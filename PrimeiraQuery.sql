@@ -1,3 +1,5 @@
+/* bla bla bla anotação */
+
 SELECT TOP (1000) [SalesOrderID]
       ,[SalesOrderDetailID]
       ,[CarrierTrackingNumber]

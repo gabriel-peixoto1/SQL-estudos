@@ -11,4 +11,4 @@ FROM
 
 /* No primeiro Select, tinhamos diversas linhas com ID de vendas iguais. 
 Ou seja, número de linhas != número de vendas. 
-Se a intenão é saber, de fato, o número de vendas diferentes registradas na tabela, SELECT DISTICNT. */
+Se a intenão é saber, de fato, o número de vendas diferentes registradas na tabela, SELECT DISTINCT. */

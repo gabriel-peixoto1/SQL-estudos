@@ -1,4 +1,4 @@
-SELECT TOP (10)
+SELECT TOP (100)
 	OrganizationLevel,
 	JobTitle,
 	BusinessEntityID,

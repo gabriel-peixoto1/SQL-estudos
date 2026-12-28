@@ -44,5 +44,53 @@ Tabela Dimensão:
 
 
 
+========================== CHAVES ==========================
+
+
+
+Def.: Chaves são variáveis únicas que podemos usar para relacionar duas ou mais tabelas.
+
+
+
+Chaves Primárias:
+
+
+
+\- Chaves Primárias são chaves em comum entre duas tabelas que NÃO se repetem em nenhuma linha. 
+
+\- Ex.: ID de Cliente, CPF do funcionário, e-mail... 
+
+\- Exemplos ruins (informações que tendem a se repetir): Nome, Função, Data de nascimento...
+
+
+
+Chave Estrangeira: 
+
+
+
+\- É uma chave primária em comum entre as duas tabelas que queremos juntar. 
+
+\- Se a primeira tabela tem ID do Cliente (chave primária) e a segunda também, ID do Cliente se torna a chave estrangeira que será ideal para usarmos no JOIN. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
